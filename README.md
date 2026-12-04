@@ -1,5 +1,7 @@
 # Mining Scan
 
+![Mining Scan — pool intelligence and public docs](assets/mining-scan-banner.png)
+
 Mining Scan is a live directory for comparing proof-of-work mining pools and coins. Use this repository to follow public project updates, find examples for the read-only Data API, and report errors in public listings. The production engine is maintained separately.
 
 - [Website](https://mining-scan.com/)
