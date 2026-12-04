@@ -1,2 +1,14 @@
-# mining-scan-public
-Public documentation, Data API examples, and release notes for Mining Scan.
+# Mining Scan
+
+Mining Scan is a live directory for comparing proof-of-work mining pools and coins. Use this repository to follow public project updates, find examples for the read-only Data API, and report errors in public listings. The production engine is maintained separately.
+
+- [Website](https://mining-scan.com/)
+- [Data API](https://mining-scan.com/data-api)
+- [Data freshness and status](https://mining-scan.com/status)
+- [Mining Scan News on Telegram](https://t.me/newsminingscan)
+- [API quick start](docs/data-api.md)
+- [Changelog](CHANGELOG.md)
+
+## Report a public listing issue
+
+Include the exact Mining Scan URL, the coin or pool name, what you see, and the expected value with a public source. If reporting data that looks stale, include the observation time in UTC. Do not include credentials, private logs, wallet seeds, or other sensitive information in public issues.
