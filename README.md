@@ -12,6 +12,10 @@ Mining Scan is a live directory for comparing proof-of-work mining pools and coi
 - [API quick start](docs/data-api.md)
 - [Changelog](CHANGELOG.md)
 
+## Live dashboard
+
+[![Mining Scan dashboard showing pool activity and coverage metrics](assets/mining-scan-dashboard.jpg)](https://mining-scan.com/)
+
 ## Report a public listing issue
 
 Include the exact Mining Scan URL, the coin or pool name, what you see, and the expected value with a public source. If reporting data that looks stale, include the observation time in UTC. Do not include credentials, private logs, wallet seeds, or other sensitive information in public issues.
