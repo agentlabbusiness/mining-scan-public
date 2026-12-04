@@ -6,6 +6,7 @@ Mining Scan is a live directory for comparing proof-of-work mining pools and coi
 - [Data API](https://mining-scan.com/data-api)
 - [Data freshness and status](https://mining-scan.com/status)
 - [Mining Scan News on Telegram](https://t.me/newsminingscan)
+- [Mining Scan on X](https://x.com/miningscan)
 - [API quick start](docs/data-api.md)
 - [Changelog](CHANGELOG.md)
 
