@@ -23,8 +23,15 @@ Every entry is tied to a **project, network, role and tier**, not just a coin ti
 2. **Hardware and network:** compare minimum and recommended CPU, RAM, swap, storage, ports, IP address, traffic, uptime, operating system, and any dedicated CPU, GPU, virtualization, or regional requirement. An unverified figure is shown as missing, not zero.
 3. **Minimum coins:** distinguish refundable collateral, delegated stake, operator self-bond, registration fee, and transaction gas. Some roles require none, and some deposits or fees are not refundable.
 4. **Coin value:** the displayed spot reference should name the market-data provider, quote currency, and UTC observation time. Approximate capital is the matched asset’s price multiplied by the confirmed coin requirement. This is a dated reference, not an executable quote, and not a hosting expense.
-5. **Cost to operate:** show hosting, networking and other recurring charges separately. Provider, plan, hardware, region, billing interval, taxes, and add-ons can affect the real price. A provider’s public advertised rate does not prove that the plan fits a particular node.
-6. **Rewards and risks:** show how the protocol rewards a role, if any, and verified fees or penalties. Do not equate protocol issuance with take-home yield. Unverified ROI is not shown.
+5. **How to set it up:** follow the official operator or delegation guide for the exact network, role and tier. Mining Scan describes the configuration, not where to rent a server or buy the asset. A VPS is not necessarily suitable when the project requires dedicated hardware, and delegation normally does not require the delegator to run a VPS.
+
+### Estimate the entry capital, not the return
+
+**Reference collateral value = verified collateral quantity × timestamped spot price for the exact asset.** For example, a confirmed 1,000-coin collateral requirement at an illustrative €0.50 per coin represents approximately €500 in collateral. That is neither a server bill nor a guaranteed cost or return. The same 1,000-coin requirement would represent €100 at €0.10 per coin. Where available, the catalogue also links to documented lock-up, withdrawal and penalty rules.
+
+- **No collateral** means the official rules establish that there is no protocol collateral requirement. **Not documented** is not zero. **Price unavailable** means the current equivalent is not shown even if the required coin amount is known.
+- Operator self-bond, a delegator's stake, and a non-refundable registration fee are separate amounts. Delegated stake is not described as an operator's personal collateral. Mainnet and testnet are never priced as the same asset.
+- A stale or mismatched price is not shown as current. This first catalogue does not rank or link hosting providers, quote VPS prices, or calculate rewards or ROI.
 
 ## First-party examples
 
