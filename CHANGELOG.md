@@ -13,3 +13,5 @@ Significant changes to the public Mining Scan product will be recorded here. Ent
 - Unified public control colors across the dashboard, pool views, [Where to Sell](https://mining-scan.com/sell) and public forms. Verified, warning and error states keep distinct colors; the mobile menu layout is unchanged.
 - Pool Hashrate now offers a searchable selector covering the tracked mined-asset catalogue. Zcash shows Sol/s shares only for fresh readings with confirmed units; incompatible or missing readings are excluded. Percentages describe the measured subset, not the entire network.
 - On phones, Pool Hashrate coin search opens inside its card at full width and filters by ticker or coin name without overlapping adjacent content.
+- Mobile Pool Hashrate search stays inside the visible screen when the keyboard opens; search results scroll within the panel.
+- The Profit calculator starts loading Bitcoin data and the coin list in parallel. PoW Registry shows a smaller first batch while the full registry continues loading, and Dashboard shares one recent-pool request between its panels.
