@@ -12,3 +12,4 @@ Significant changes to the public Mining Scan product will be recorded here. Ent
 - Section switching no longer fetches Dashboard-only data on other views. Coins and Profit share the coin list, and a quick return to the same Leaderboard view reuses its recent result. Coverage now labels the Verified count as source checks.
 - Unified public control colors across the dashboard, pool views, [Where to Sell](https://mining-scan.com/sell) and public forms. Verified, warning and error states keep distinct colors; the mobile menu layout is unchanged.
 - Pool Hashrate now offers a searchable selector covering the tracked mined-asset catalogue. Zcash shows Sol/s shares only for fresh readings with confirmed units; incompatible or missing readings are excluded. Percentages describe the measured subset, not the entire network.
+- On phones, Pool Hashrate coin search opens inside its card at full width and filters by ticker or coin name without overlapping adjacent content.
