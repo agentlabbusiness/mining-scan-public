@@ -1,6 +1,6 @@
 # Nodes and Masternodes: how to read the catalogue
 
-Mining Scan distinguishes **running a node** from **delegating stake**. This guide describes the catalogue and its evidence rules. The initial reference examples below are not a claim that the live catalogue has already been populated.
+Mining Scan distinguishes **running a node** from **delegating stake**. The live [Nodes catalogue](https://mining-scan.com/nodes) includes published profiles, and the [Masternodes view](https://mining-scan.com/masternodes) filters to that role. The examples below point to upstream resources; listed roles are not by themselves a recommendation or a claim that registration is open.
 
 ## Find the right role
 
@@ -31,7 +31,11 @@ Every entry is tied to a **project, network, role and tier**, not just a coin ti
 
 - **No collateral** means the official rules establish that there is no protocol collateral requirement. **Not documented** is not zero. **Price unavailable** means the current equivalent is not shown even if the required coin amount is known.
 - Operator self-bond, a delegator's stake, and a non-refundable registration fee are separate amounts. Delegated stake is not described as an operator's personal collateral. Mainnet and testnet are never priced as the same asset.
-- A stale or mismatched price is not shown as current. This first catalogue does not rank or link hosting providers, quote VPS prices, or calculate rewards or ROI.
+- A stale or mismatched price is not shown as current. A spot reference is not a hosting quote or an estimate of rewards or ROI.
+
+## Known Issues & Fixes
+
+Selected profiles show source-linked upstream fixes and upgrade notes. For example, the [Firo masternode profile](https://mining-scan.com/nodes#profile-cf1a5403e6430c5874f9) links an interrupted reindex fix to the [upstream release](https://github.com/firoorg/firo/releases/tag/v0.14.18.2). Match a note to the affected software, version and role before using it. A historical fix is not a current upgrade recommendation, evidence that every installation was tested, or a guarantee of automated monitoring. No entry means no note is shown for that profile, not that the software has no issues.
 
 ## First-party examples
 
@@ -43,12 +47,12 @@ Every entry is tied to a **project, network, role and tier**, not just a coin ti
 | Monero mainnet · full node | [Daemon reference and pruning](https://docs.getmonero.org/interacting/monerod-reference/) | [Monero releases](https://github.com/monero-project/monero/releases) |
 | Tari L1 · full node | [Tari documentation](https://tari.com/) | [Tari L1 repository](https://github.com/tari-project/tari) |
 | Tari Ootle L2 · validator | [Ootle validator guide](https://ootle.tari.com/validators/run-a-validator-node/) | [Tari Ootle releases](https://github.com/tari-project/tari-ootle/releases) |
-| Streamr · operator / delegator | [Operator hardware and setup](https://docs.streamr.network/guides/become-an-operator/), [delegation](https://docs.streamr.network/streamr-network/network-roles/delegators/) | [Streamr node repository](https://github.com/streamr-dev/network-monorepo) |
+| Streamr · operator / delegator | [Operator hardware and setup](https://docs.streamr.network/guides/become-an-operator/), [delegation](https://docs.streamr.network/streamr-network/network-roles/delegators/) | [Streamr node repository](https://github.com/streamr-dev/network) |
 
 Tari L1 uses **XTM** and Ootle uses **TARI**. An XTM price is not a TARI price. Another example: Dash lists 1,000 DASH collateral for a regular masternode and 4,000 DASH for an EvoNode; those are not server charges.
 
 ## Coverage and corrections
 
-The catalogue is expanded against dated discovery lists, with exact duplicates, inactive entries, unsupported networks, and missing documentation tracked separately. A company or role found in an index is not automatically verified. “Covered” means reviewed against the named sources, not every operator or hosting company worldwide.
+A company or role found in an index is not automatically verified. Coverage refers to the published profiles and their named sources, not every operator or network worldwide. See the [verification methodology](verification-methodology.md).
 
 To suggest a correction, include the project, mainnet/testnet, role/tier, exact fact, primary URL, and observation date in UTC. Never send private keys, wallet seeds, tokens, node credentials, or personal account details.
