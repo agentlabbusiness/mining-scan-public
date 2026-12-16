@@ -35,7 +35,7 @@ Every entry is tied to a **project, network, role and tier**, not just a coin ti
 
 ## Known Issues & Fixes
 
-Selected profiles show source-linked upstream fixes and upgrade notes. For example, the [Firo masternode profile](https://mining-scan.com/nodes#profile-cf1a5403e6430c5874f9) links an interrupted reindex fix to the [upstream release](https://github.com/firoorg/firo/releases/tag/v0.14.18.2). Match a note to the affected software, version and role before using it. A historical fix is not a current upgrade recommendation, evidence that every installation was tested, or a guarantee of automated monitoring. No entry means no note is shown for that profile, not that the software has no issues.
+Selected profiles show source-linked upstream fixes and upgrade notes. For example, the [Firo masternode profile](https://mining-scan.com/nodes#profile-cf1a5403e6430c5874f9) links to [Firo Core v0.14.18.2](https://github.com/firoorg/firo/releases/tag/v0.14.18.2) and [PR #1991](https://github.com/firoorg/firo/pull/1991). The fix restores resumption of an interrupted reindex after a clean shutdown, when pending Spark proofs verify and chainstate flush succeeds. It preserves recovery after an unclean shutdown or failed verification or flush, and does not change consensus rules. Match a note to the affected software, version and role before using it. A historical fix is not a current upgrade recommendation, evidence that every installation was tested, or a guarantee of automated monitoring. No entry means no note is shown for that profile, not that the software has no issues.
 
 ## First-party examples
 

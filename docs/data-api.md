@@ -1,11 +1,16 @@
 # Public Data API quick start
 
-The [production Data API reference](https://mining-scan.com/data-api) describes public endpoint behavior, fields, limits and attribution. The pool and coin exports are read-only and do not require an API key.
+The [production Data API reference](https://mining-scan.com/data-api) describes public endpoint behavior, fields, limits and attribution. There are two read-only directory export endpoints, for pools and coins. They support JSON and CSV without an API key. The status report and coin-exit snapshot are separate JSON references, not additional directory exports.
 
 | Method and path | Response |
 | --- | --- |
 | `GET /api/export/pools` | Pool export. JSON by default; add `format=csv` for CSV. |
 | `GET /api/export/coins` | Coin export. JSON by default; add `format=csv` for CSV. |
+
+## Related JSON routes
+
+| Method and path | Response |
+| --- | --- |
 | `GET /api/status` | Machine-readable service status and source coverage. Not an export envelope. |
 | `GET /api/coin-exits` | Separate coin-exit snapshot; do not treat venue, pair, verified-route or payout counts as interchangeable. |
 

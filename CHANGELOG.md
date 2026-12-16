@@ -2,11 +2,11 @@
 
 Significant changes to the public Mining Scan product will be recorded here. Entries should give the release date, explain what changed for users, and link to a public page where the change can be checked.
 
-## Unreleased documentation
+## 2026-12-16 · Documentation only
 
 - Aligns the public README with the live directory, Proof-of-Work Registry, Nodes and Masternodes, calculator, Where to Sell, Data API, data status and news.
 - Documents selected source-linked Known Issues & Fixes and distinguishes missing data, reported zero, stale observations and verified evidence.
-- Adds the public vision, roadmap, reporting and contribution guides. Community remains in development; this is not a Community release or an engine change.
+- Adds the public vision, roadmap, reporting and contribution guides; preserves the approved original vision illustration. Community remains in development; this is not a Community release or an engine change.
 
 ## 2026-12-11
 
